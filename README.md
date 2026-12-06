@@ -1,5 +1,15 @@
 # Data Learning Library — Group Content System
 
+## Current group contribution · Lecture to Learning
+
+Megan and Daniel’s current shared project is **[Lecture to Learning](https://github.com/mtm5913/lecture-to-learning)**, with a [working hosted release](https://lecture.megan373lab.xyz/). The Data Learning Library proposal below is historical design input, not the current team’s full implementation status.
+
+Daniel’s separately prepared **[library evidence desk component](component/README.md)** adds side-by-side citation checking and source/version filters. [Review-ready handoff, actual AI cross-checks and remaining personal work](REVIEW-READY.md). A [static component preview](docs/reader-review.html) contains a clearly labeled saved synthetic-output snapshot; the local adapter can exercise the component against the shared app without changing its release.
+
+**Integration status:** Pending Megan’s review and shared integration. Preparation is AI-assisted and is not a completed peer review or a claim that Daniel personally ran the recorded automated tests. The older no-partner status below belongs to the original proposal.
+
+## Historical Plan
+
 **Review 1 / Plan.** Educational-content publishing: contributors prepare source-backed SQL/pandas learning cards; a different reviewer approves them before publication. Proposed behavior, not a built content system.
 
 **Team status:** Daniel prepared this proposal with AI assistance. Partner agreement, a named second owner/reviewer and real peer feedback are pending. No instructor-approved solo exception is claimed.

@@ -1,0 +1,40 @@
+{
+  "executed_at_utc": "2026-12-06T20:20:05.197234+00:00",
+  "actor": "AI automated local browser checks",
+  "passed": 8,
+  "checks": [
+    {
+      "check": "Saved snapshot is labeled and source/output comparison opens",
+      "passed": true
+    },
+    {
+      "check": "Negative fixtures flag changed wording and duplicate passage IDs",
+      "passed": true
+    },
+    {
+      "check": "Negative fixture flags missing source evidence",
+      "passed": true
+    },
+    {
+      "check": "Component integrates with actual shared approved-library API without teacher cookie",
+      "passed": true
+    },
+    {
+      "check": "Source and version selection preserve only the selected published material",
+      "passed": true
+    },
+    {
+      "check": "Unmatched query reports a search gap",
+      "passed": true
+    },
+    {
+      "check": "Source comparison has no document overflow at 390px",
+      "passed": true
+    },
+    {
+      "check": "Source revision withdraws output and component reload displays no stale material",
+      "passed": true
+    }
+  ],
+  "limits": "No paid model call; saved RAG response used only for citation-rendering fixture. Synthetic group data only. Not a human peer review or learner observation."
+}

@@ -1,5 +1,9 @@
 # Data Learning Library · Group Content System Plan
 
+#### Current shared project and separate component
+
+The current Megan + Daniel project is [Lecture to Learning](https://github.com/mtm5913/lecture-to-learning), not a standalone SQL/pandas library. This original proposal remains historical input to the shared design. Daniel’s [separate evidence-desk component and integration handoff](https://github.com/dan38-cmyk/Group-Content-System/blob/review4-component/REVIEW-READY.md) and [code](https://github.com/dan38-cmyk/Group-Content-System/tree/review4-component/component) document the current preparation. Actual personal and peer observations remain pending; existing automated checks are labeled AI-run.
+
 Status: Daniel's AI-assisted draft for discussion, not an agreed team plan. No teammate, ownership agreement, peer review, import, application test or hosted system is claimed. Keep this separate from the individual portfolio and RAG records. This repository contains Daniel’s preparatory contribution; publishing it does not establish team agreement or solo-submission approval.
 
 #### Project idea: Data Learning Library
