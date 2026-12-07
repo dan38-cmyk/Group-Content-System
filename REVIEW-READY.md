@@ -8,7 +8,7 @@ The message exchange supplied by Daniel confirms agreement to prepare distinct p
 
 ## Open Daniel’s component
 
-- [Static component preview](https://dan38-cmyk.github.io/Group-Content-System/reader-review.html) after this branch is adopted into the Pages source. Until then this is an expected URL, not a verified deployment.
+- [Static component preview](https://dan38-cmyk.github.io/Group-Content-System/reader-review.html?demo=snapshot) after this branch is adopted into the Pages source. Until then this is an expected URL, not a verified deployment.
 - [Component source and local live-adapter instructions](component/README.md).
 - `docs/reader-review.html`: separately runnable, read-only preview using a labeled snapshot of actual approved synthetic output. This snapshot is not a newly generated answer or a current server-state assertion.
 - `component/preview.py`: integrates the page with the existing shared backend in a **local disposable workspace**, without editing the shared checkout or deployed release. It accepts `--shared-checkout` and `--port`.

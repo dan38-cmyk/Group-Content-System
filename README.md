@@ -4,7 +4,7 @@
 
 Megan and Daniel’s current shared project is **[Lecture to Learning](https://github.com/mtm5913/lecture-to-learning)**, with a [working hosted release](https://lecture.megan373lab.xyz/). The Data Learning Library proposal below is historical design input, not the current team’s full implementation status.
 
-Daniel’s separately prepared **[library evidence desk component](component/README.md)** adds side-by-side citation checking and source/version filters. [Review-ready handoff, actual AI cross-checks and remaining personal work](REVIEW-READY.md). A [static component preview](docs/reader-review.html) contains a clearly labeled saved synthetic-output snapshot; the local adapter can exercise the component against the shared app without changing its release.
+Daniel’s separately prepared **[library evidence desk component](component/README.md)** adds side-by-side citation checking and source/version filters. [Review-ready handoff, actual AI cross-checks and remaining personal work](REVIEW-READY.md). A [static component preview](docs/reader-review.html?demo=snapshot) contains a clearly labeled saved synthetic-output snapshot; the local adapter can exercise the component against the shared app without changing its release.
 
 **Integration status:** Pending Megan’s review and shared integration. Preparation is AI-assisted and is not a completed peer review or a claim that Daniel personally ran the recorded automated tests. The older no-partner status below belongs to the original proposal.
 

@@ -18,7 +18,7 @@ An exact match is a provenance check, not a truth check or proof that a human re
 python -X utf8 component/preview.py --shared-checkout /path/to/lecture-to-learning --port 8092
 ```
 
-Open http://127.0.0.1:8092/review.html for the saved example. The adapter serves the existing app using a separate local SQLite database in this repository's ignored runtime directory. It does not change the shared checkout or its release manifest, and it never connects to Megan's hosted database.
+Open http://127.0.0.1:8092/review.html?demo=snapshot for the explicit saved example. The adapter serves the existing app using a separate local SQLite database in this repository's ignored runtime directory. It does not change the shared checkout or its release manifest, and it never connects to Megan's hosted database.
 
 Use UTF-8 mode on Windows so the shared application's text reads preserve the synthetic source's punctuation and time labels. For byte-based release verification, also preserve the Git source's LF bytes; automatic CRLF checkout conversion can otherwise produce a runtime mismatch without a source-code edit. The adapter does not regenerate the manifest to hide that mismatch.
 
